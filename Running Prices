@@ -1,3 +1,21 @@
+<html>
+<style>
+body {
+            background-color: rgb(97, 250, 255);
+            
+
+        }
+ 
+    h1{
+        color: rgb(212, 34, 49);
+        font-weight:bold;
+        
+    }
+    h2{
+        color: rgb(27, 55, 148);
+    }
+    
+</style> 
 <h1> Prices</h1>
   <h2 id="Running">Running Shoes</h2>
  
@@ -41,3 +59,4 @@
                   
  </ol>
  <a href="#Top">Top of Page</a>
+</html>
